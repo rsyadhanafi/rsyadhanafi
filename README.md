@@ -3,7 +3,7 @@
   <p><code>COMPUTER SCIENCE UNDERGRADUATE · UNIVERSITAS ARY GINANJAR · INDONESIA</code></p>
   <h1>Hi, I'm Muhammad Irsyad Hanafi.</h1>
   <a href="https://irsyadhanafi.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=900&color=1B1A18&center=true&vCenter=true&width=640&lines=01+%2F+ML+%26+AI+ENGINEER+%E2%80%94+DATA+TO+PRODUCTION+MODELS;02+%2F+FULL-STACK+WEB+DEVELOPER+%E2%80%94+ARCHITECTURE+TO+LIVE+APP;03+%2F+GRAPHIC+DESIGNER+%E2%80%94+EDITORIAL+VISUAL+SYSTEMS;04+%2F+KEYNOTE+SPEAKER+%26+MC+%E2%80%94+IDEAS+IN+PUBLIC" alt="Disciplines" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=900&color=F5F3EE&center=true&vCenter=true&width=640&lines=01+%2F+ML+%26+AI+ENGINEER+%E2%80%94+DATA+TO+PRODUCTION+MODELS;02+%2F+FULL-STACK+WEB+DEVELOPER+%E2%80%94+ARCHITECTURE+TO+LIVE+APP;03+%2F+GRAPHIC+DESIGNER+%E2%80%94+EDITORIAL+VISUAL+SYSTEMS;04+%2F+KEYNOTE+SPEAKER+%26+MC+%E2%80%94+IDEAS+IN+PUBLIC" alt="Disciplines" />
   </a>
   <p>
     <em>Models that understand, software built for clarity, and ideas shared in public.</em>
