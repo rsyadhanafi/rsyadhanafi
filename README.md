@@ -1,26 +1,26 @@
 <div align="center">
   <br />
-  <p><code>COMPUTER SCIENCE STUDENT · UNIVERSITAS ARY GINANJAR · INDONESIA</code></p>
-  <h1>Hi, I'm Hanafi.</h1>
-  <p>
-    <strong>ML / AI Engineer</strong> &nbsp;·&nbsp;
-    <strong>Web Developer</strong> &nbsp;·&nbsp;
-    <strong>Graphic Designer</strong> &nbsp;·&nbsp;
-    <strong>Keynote Speaker</strong>
-  </p>
+  <p><code>COMPUTER SCIENCE UNDERGRADUATE · UNIVERSITAS ARY GINANJAR · INDONESIA</code></p>
+  <h1>Hi, I'm Muhammad Irsyad Hanafi.</h1>
+  <a href="https://irsyadhanafi.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=900&color=1B1A18&center=true&vCenter=true&width=640&lines=01+%2F+ML+%26+AI+ENGINEER+%E2%80%94+DATA+TO+PRODUCTION+MODELS;02+%2F+FULL-STACK+WEB+DEVELOPER+%E2%80%94+ARCHITECTURE+TO+LIVE+APP;03+%2F+GRAPHIC+DESIGNER+%E2%80%94+EDITORIAL+VISUAL+SYSTEMS;04+%2F+KEYNOTE+SPEAKER+%26+MC+%E2%80%94+IDEAS+IN+PUBLIC" alt="Disciplines" />
+  </a>
   <p>
     <em>Models that understand, software built for clarity, and ideas shared in public.</em>
   </p>
   <br />
   <p>
     <a href="https://irsyadhanafi.vercel.app">
-      <img src="https://img.shields.io/badge/PORTFOLIO-irsyadhanafi.vercel.app-1B1A18?style=for-the-badge&labelColor=F5F3EE" alt="Portfolio" />
+      <img src="https://img.shields.io/badge/ENTER_PORTFOLIO-irsyadhanafi.vercel.app-1B1A18?style=for-the-badge&labelColor=F5F3EE" alt="Interactive Portfolio" />
     </a>
     <a href="https://doi.org/10.70063/techcompinnovations.v1i2.54">
-      <img src="https://img.shields.io/badge/PUBLICATION-DOI%2010.70063-1B263B?style=for-the-badge&labelColor=F5F3EE" alt="Publication" />
+      <img src="https://img.shields.io/badge/PEER--REVIEWED_PAPER-DOI_10.70063-1B263B?style=for-the-badge&labelColor=F5F3EE" alt="Research Publication" />
     </a>
-    <a href="https://www.linkedin.com/in/muhammad-irsyad-hanafi">
-      <img src="https://img.shields.io/badge/STATUS-AVAILABLE%20FOR%20INTERN%20%26%20WORK-2D4739?style=for-the-badge&labelColor=F5F3EE" alt="Availability" />
+    <a href="https://pelanid.vercel.app">
+      <img src="https://img.shields.io/badge/LIVE_PRODUCT-pelanid.vercel.app-3D1E36?style=for-the-badge&labelColor=F5F3EE" alt="Pelan PWA" />
+    </a>
+    <a href="https://irsyadhanafi.vercel.app#contact">
+      <img src="https://img.shields.io/badge/STATUS-OPEN_TO_INTERN_%26_WORK-2D4739?style=for-the-badge&labelColor=F5F3EE" alt="Availability" />
     </a>
   </p>
 </div>
@@ -29,124 +29,130 @@
 
 ---
 
-### `00` / ABOUT ME
+### `00` / EXECUTIVE SUMMARY
 
-Mahasiswa Ilmu Komputer di **Universitas Ary Ginanjar** (2024–sekarang) yang berfokus pada pengembangan sistem **Machine Learning / Deep Learning** *end-to-end* serta arsitektur **Full-Stack Web**. Terbiasa menjembatani riset AI—mulai dari *data preprocessing*, *computer vision*, hingga *natural language processing*—ke dalam antarmuka produk digital yang fungsional, modular, dan siap digunakan.
+Computer Science student at **Universitas Ary Ginanjar** (2024–present) specializing in **Machine Learning / Deep Learning** pipelines and **Full-Stack Web Engineering**. I focus on taking models out of isolated notebooks and shipping them inside clean, modular, user-facing products.
 
-- **Current Focus:** Computer Vision (Object Detection), NLP Sentiment Architectures, dan Full-Stack Web Applications.
-- **Published Research:** Co-author pada jurnal *Technology & Computing Innovations* mengenai AI & komunikasi dalam *Halal Supply Chain Management* (`DOI: 10.70063/techcompinnovations.v1i2.54`).
-- **Beyond Code:** Aktif sebagai co-MC untuk forum akademik & internasional kampus, pengajar kelas, serta perancang identitas visual editorial.
+- **Engineering Focus:** Computer Vision (YOLOv8 object detection, imbalanced image classification), NLP architectures (LSTM & word embeddings), and TypeScript/Next.js web systems.
+- **Published Research:** Co-author in *Technology & Computing Innovations* on AI and communication in Halal Supply Chain Management ([`DOI: 10.70063/techcompinnovations.v1i2.54`](https://doi.org/10.70063/techcompinnovations.v1i2.54)).
+- **Leadership & Communication:** Classroom instructor, competitive debater (KDMI Wilayah 2025), and bilingual co-MC for international academic forums.
 
 ---
 
-### `01` / FOUR DISCIPLINES
+### `01` / BEHIND THE DOORS — INTERACTIVE DISCIPLINE MATRIX
+
+> *Inspired by the four architectural rooms on [irsyadhanafi.vercel.app](https://irsyadhanafi.vercel.app) — expand any room below to inspect core capabilities.*
+
+<details open>
+  <summary><strong><code>DOOR 01</code> &nbsp; ML / AI Engineer</strong> &nbsp;—&nbsp; <em>Data to Intelligent Production Models</em></summary>
+  <br />
+  <ul>
+    <li><strong>Data Engineering & Preprocessing:</strong> Exploratory data analysis, text normalization (NLTK), OpenCV frame extraction, CVAT dataset annotation, and class-imbalance mitigation (<code>class_weight</code>, data augmentation).</li>
+    <li><strong>Deep Learning & Computer Vision:</strong> Convolutional architectures, YOLOv8 real-time object detection, and recurrent NLP models (LSTM with pre-trained Word2Vec vs. trainable embeddings).</li>
+    <li><strong>Evaluation & Interactive Inference:</strong> Model benchmarking, confusion matrix diagnostics, and browser-accessible inference dashboards.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong><code>DOOR 02</code> &nbsp; Web Developer</strong> &nbsp;—&nbsp; <em>End to End, From Architecture to Live App</em></summary>
+  <br />
+  <ul>
+    <li><strong>Full-Stack Architecture:</strong> Modular frontend and backend systems built with TypeScript, Next.js, React, and Vite.</li>
+    <li><strong>Content & Data Modeling:</strong> Headless CMS engineering (Payload CMS), relational schema design in PostgreSQL/Supabase, and cloud object storage (Vercel Blob).</li>
+    <li><strong>Progressive Web Apps & Automation:</strong> Offline-capable PWAs, service workers, scheduled push notifications, and CI/CD pipelines on GitHub & Vercel.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong><code>DOOR 03</code> &nbsp; Graphic Designer</strong> &nbsp;—&nbsp; <em>Visual Content True to the Brand</em></summary>
+  <br />
+  <ul>
+    <li><strong>Brand & Editorial Systems:</strong> Visual identity guidelines, event key visuals, typography hierarchy, and poster series.</li>
+    <li><strong>Product UI/UX & Curation:</strong> Wireframing, interactive interface direction, and visual color grading (Canva, Adobe Lightroom).</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong><code>DOOR 04</code> &nbsp; Keynote Speaker & Facilitator</strong> &nbsp;—&nbsp; <em>Ideas in Public</em></summary>
+  <br />
+  <ul>
+    <li><strong>Stage & Academic Moderation:</strong> Co-MC for <em>International Symposium 2026</em> and <em>Studium Generale</em> at Universitas Ary Ginanjar.</li>
+    <li><strong>Teaching & Workshops:</strong> Technical instruction, student leadership mentoring, and structured debate (KDMI Wilayah 2025).</li>
+  </ul>
+</details>
+
+---
+
+### `02` / SELECTED CASE STUDIES & LIVE REPOSITORIES
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><code>01</code> &nbsp;ML / AI Engineer</h4>
-      <p><sub>DATA TO INTELLIGENT PRODUCTION MODELS</sub></p>
-      <ul>
-        <li>Exploratory Data Analysis & imbalanced dataset handling</li>
-        <li>Computer Vision (YOLOv8, OpenCV, CVAT annotation pipelines)</li>
-        <li>NLP & Deep Learning (LSTM, Word2Vec embeddings, TensorFlow/Keras)</li>
-        <li>Model evaluation, optimization & interactive inference deployment</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4><code>02</code> &nbsp;Web Developer</h4>
-      <p><sub>END TO END, FROM ARCHITECTURE TO LIVE APP</sub></p>
-      <ul>
-        <li>Modular full-stack architecture with TypeScript & Next.js</li>
-        <li>Headless CMS integration (Payload CMS) & PostgreSQL modeling</li>
-        <li>Progressive Web Apps (PWA) with offline support & push notifications</li>
-        <li>Cloud deployment, CI/CD & automated workflows (Vercel, Supabase)</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><code>03</code> &nbsp;Graphic Designer</h4>
-      <p><sub>VISUAL CONTENT TRUE TO THE BRAND</sub></p>
-      <ul>
-        <li>Brand identity, editorial posters & event key visuals</li>
-        <li>UI/UX wireframing, typography hierarchy & design systems</li>
-        <li>Visual curation & color grading (Canva, Adobe Lightroom)</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4><code>04</code> &nbsp;Keynote Speaker & Facilitator</h4>
-      <p><sub>SHARING KNOWLEDGE ON STAGE & COMMUNITIES</sub></p>
-      <ul>
-        <li>Co-MC at <em>International Symposium 2026</em> & <em>Studium Generale</em> (UAG)</li>
-        <li>Technical workshops, classroom teaching & student leadership mentoring</li>
-        <li>Competitive debating (KDMI Wilayah 2025)</li>
-      </ul>
-    </td>
-  </tr>
+  <thead>
+    <tr>
+      <th align="left">Index</th>
+      <th align="left">Project & Live Links</th>
+      <th align="left">Domain</th>
+      <th align="left">Key Metrics & Engineering Scope</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>01</code></td>
+      <td>
+        <strong>IMDB Sentiment Analysis (RNN / LSTM)</strong><br />
+        <a href="https://github.com/rsyadhanafi/Deep-Learning-Projects"><code>Repository</code></a> ·
+        <a href="https://rsyadhanafi.github.io/Deep-Learning-Projects/"><code>Live Inference Demo</code></a>
+      </td>
+      <td><code>NLP · Deep Learning</code></td>
+      <td>
+        End-to-end TensorFlow/Keras & NLTK pipeline trained on <strong>49,582 deduplicated movie reviews</strong>. Benchmarked frozen Word2Vec (51.20% val acc) against trainable Keras Embeddings (<strong>86.39% peak val acc</strong>) with an interactive web inference UI.
+      </td>
+    </tr>
+    <tr>
+      <td><code>02</code></td>
+      <td>
+        <strong>Pelan.app — Habit Tracker PWA</strong><br />
+        <a href="https://github.com/rsyadhanafi/Pelan-app"><code>Repository</code></a> ·
+        <a href="https://pelanid.vercel.app"><code>Live App</code></a>
+      </td>
+      <td><code>Full-Stack · PWA</code></td>
+      <td>
+        Behavioral smoking-cessation PWA built with <strong>Vite, TypeScript, and Supabase</strong>. Features weekly quota tracking, <em>Social Survival Mode</em>, high-risk time-blocking, reflective check-ins, and automated push notifications.
+      </td>
+    </tr>
+    <tr>
+      <td><code>03</code></td>
+      <td>
+        <strong>YOLOv8 Traffic & Agricultural Vision</strong><br />
+        <a href="https://github.com/rsyadhanafi/Computer-Vision-Projects"><code>Repository</code></a>
+      </td>
+      <td><code>Computer Vision</code></td>
+      <td>
+        Multi-task vision repository covering real-time traffic object detection (OpenCV frame-skipping + CVAT bounding-box pipeline) and imbalanced agricultural pest classification (<code>224×224</code>, <code>ImageDataGenerator</code>, weighted loss).
+      </td>
+    </tr>
+    <tr>
+      <td><code>04</code></td>
+      <td>
+        <strong>Architectural Portfolio & Headless CMS</strong><br />
+        <a href="https://irsyadhanafi.vercel.app"><code>Live Site</code></a>
+      </td>
+      <td><code>Next.js · Payload CMS</code></td>
+      <td>
+        Interactive 3D-perspective room portfolio engineered with <strong>Next.js, TypeScript, Payload CMS, PostgreSQL, and Vercel Blob</strong>—featuring physics-driven UI elements, HTML5 video mockups, and dynamic CMS collections.
+      </td>
+    </tr>
+  </tbody>
 </table>
 
----
-
-### `02` / SELECTED ARCHIVE & REPOSITORIES
-
-| Index | Project | Domain | Architecture & Highlights |
-| :--- | :--- | :--- | :--- |
-| **`01`** | [**IMDB Sentiment Analysis (RNN / LSTM)**](https://github.com/rsyadhanafi/Deep-Learning-Projects) | `NLP / Deep Learning` | Pipeline klasifikasi sentimen pada 49.582 ulasan film IMDB; membandingkan *frozen* Word2Vec (51.20% val acc) vs *trainable* Keras Embedding (**86.39% peak val acc**) dengan dashboard inferensi interaktif. |
-| **`02`** | [**YOLOv8 Traffic & Agricultural Vision**](https://github.com/rsyadhanafi/Computer-Vision-Projects) | `Computer Vision` | Deteksi objek lalu lintas berbasis YOLOv8 dengan *frame extraction* OpenCV & anotasi CVAT, serta klasifikasi citra *imbalanced* (`224×224`, `class_weight`, `ImageDataGenerator`). |
-| **`03`** | [**Pelan.app**](https://github.com/rsyadhanafi/Pelan-app) | `Full-Stack PWA` | Web app *habit-tracker* berbasis Vite, TypeScript, dan Supabase untuk mengurangi konsumsi rokok secara terukur dengan *Social Survival Mode*, *time-blocking*, dan *push notifications*. |
-| **`04`** | [**Architectural Portfolio & CMS**](https://irsyadhanafi.vercel.app) | `Next.js + Payload` | Portofolio interaktif bergaya arsitektural yang dibangun dengan Next.js, TypeScript, Payload CMS, PostgreSQL, dan Vercel Blob storage. |
-
----
-
-### `03` / TECH STACK & TOOLS
-
-**Languages & Core**
-<p>
-  <img src="https://img.shields.io/badge/Python-1B263B?style=flat-square&logo=python&logoColor=F5F3EE" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-1B263B?style=flat-square&logo=typescript&logoColor=F5F3EE" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-1B263B?style=flat-square&logo=javascript&logoColor=F5F3EE" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQL-1B263B?style=flat-square&logo=postgresql&logoColor=F5F3EE" alt="SQL" />
-</p>
-
-**Machine Learning & Data**
-<p>
-  <img src="https://img.shields.io/badge/TensorFlow-3D1E36?style=flat-square&logo=tensorflow&logoColor=F5F3EE" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Keras-3D1E36?style=flat-square&logo=keras&logoColor=F5F3EE" alt="Keras" />
-  <img src="https://img.shields.io/badge/PyTorch-3D1E36?style=flat-square&logo=pytorch&logoColor=F5F3EE" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/YOLOv8-3D1E36?style=flat-square&logo=yolo&logoColor=F5F3EE" alt="YOLOv8" />
-  <img src="https://img.shields.io/badge/OpenCV-3D1E36?style=flat-square&logo=opencv&logoColor=F5F3EE" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-3D1E36?style=flat-square&logo=scikitlearn&logoColor=F5F3EE" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/NLTK-3D1E36?style=flat-square" alt="NLTK" />
-</p>
-
-**Web, Database & Cloud**
-<p>
-  <img src="https://img.shields.io/badge/Next.js-2D4739?style=flat-square&logo=nextdotjs&logoColor=F5F3EE" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-2D4739?style=flat-square&logo=react&logoColor=F5F3EE" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-2D4739?style=flat-square&logo=vite&logoColor=F5F3EE" alt="Vite" />
-  <img src="https://img.shields.io/badge/Payload_CMS-2D4739?style=flat-square&logo=payloadcms&logoColor=F5F3EE" alt="Payload CMS" />
-  <img src="https://img.shields.io/badge/PostgreSQL-2D4739?style=flat-square&logo=postgresql&logoColor=F5F3EE" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-2D4739?style=flat-square&logo=supabase&logoColor=F5F3EE" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Vercel-2D4739?style=flat-square&logo=vercel&logoColor=F5F3EE" alt="Vercel" />
-</p>
-
----
-
-### `04` / GITHUB METRICS
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rsyadhanafi&show_icons=true&hide_border=true&bg_color=F5F3EE&title_color=1B1A18&text_color=3A3834&icon_color=8C3B2B" alt="Hanafi's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rsyadhanafi&layout=compact&hide_border=true&bg_color=F5F3EE&title_color=1B1A18&text_color=3A3834" alt="Top Languages" />
-</div>
-
----
-
-<div align="center">
+<details>
+  <summary><strong>Click to inspect system architecture flow</strong></summary>
   <br />
-  <p><code>OPEN FOR INTERNSHIPS & ENGINEERING ROLES IN ML / AI & FULL-STACK DEVELOPMENT</code></p>
-  <p>
-    Explore the interactive rooms at <a href="https://irsyadhanafi.vercel.app"><strong>irsyadhanafi.vercel.app</strong></a>
-  </p>
-  <br />
-</div>
+
+```text
+┌───────────────────────────┐      ┌────────────────────────────┐      ┌──────────────────────────┐
+│   DATA & EXPERIMENTATION  │ ───► │    MODELING & BACKEND      │ ───► │   PRODUCTION INTERFACE   │
+├───────────────────────────┤      ├────────────────────────────┤      ├──────────────────────────┤
+│ • Google Colab (T4 GPU)   │      │ • TensorFlow / Keras / PT  │      │ • Next.js / React / Vite │
+│ • Kaggle Datasets & NLTK  │      │ • YOLOv8 & OpenCV          │      │ • Interactive Inference  │
+│ • OpenCV & CVAT Labeling  │      │ • Payload CMS & PostgreSQL │      │ • Vercel Edge & PWA      │
+└───────────────────────────┘      └────────────────────────────┘      └──────────────────────────┘
