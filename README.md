@@ -1,3 +1,7 @@
+<div align="right">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=rsyadhanafi.rsyadhanafi&query_only=true" alt="Visitor Badge"/>
+</div>
+
 <div align="center">
   <br />
   <p><code>COMPUTER SCIENCE UNDERGRADUATE · UNIVERSITAS ARY GINANJAR · INDONESIA</code></p>
